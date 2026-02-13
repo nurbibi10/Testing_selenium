@@ -1,0 +1,46 @@
+20:22:53 - INFO - NEG-01: Open homepage
+20:22:56 - INFO - Click Signup/Login
+20:22:59 - INFO - Enter invalid credentials
+20:23:00 - INFO - Verify error message displayed
+20:23:00 - INFO - PASS: Invalid login handled correctly
+20:23:01 - INFO - NEG-02: Open homepage
+20:23:03 - INFO - Click Signup/Login
+20:23:04 - INFO - Submit empty login form
+20:23:04 - INFO - Verify system response for empty login
+20:23:04 - INFO - PASS: Empty login handled
+20:23:04 - INFO - NEG-03: Open homepage
+20:23:07 - INFO - Open Products page
+20:23:09 - INFO - Submit empty search
+20:23:11 - INFO - Verify empty search behavior
+20:23:11 - INFO - PASS: Empty search handled correctly
+20:23:12 - INFO - REG-01: Open login page
+20:23:14 - INFO - Enter credentials
+20:23:17 - INFO - Verify successful login
+20:23:17 - INFO - PASS: Login successful
+20:23:17 - INFO - REG-02: Open homepage
+20:23:21 - INFO - Open Products page
+20:23:24 - INFO - Search for product: Dress
+20:23:25 - INFO - Verify search results
+20:23:25 - INFO - PASS: Search working
+20:23:26 - INFO - REG-03: Open Products page
+20:23:29 - INFO - Add first product to cart using JS click to bypass ads
+20:23:29 - INFO - Verify product added popup
+20:23:29 - INFO - PASS: Product added to cart
+20:23:30 - INFO - REG-04: Open homepage
+20:23:32 - INFO - Open Cart page
+20:23:33 - INFO - Verify cart page loaded
+20:23:33 - INFO - PASS: Cart opened successfully
+20:23:34 - INFO - REG-05: Direct Login and Logout
+20:23:40 - INFO - Click Logout
+20:23:41 - INFO - Verify login page title
+20:23:41 - INFO - PASS: Logout successful
+20:23:41 - INFO - SMOKE: Opening homepage
+20:23:44 - INFO - SMOKE: Homepage loaded successfully
+20:23:44 - INFO - SMOKE: Opening products page
+20:23:50 - INFO - SMOKE: Products page opened
+20:23:50 - INFO - SMOKE: Opening login page
+20:23:54 - INFO - SMOKE: Login page opened
+20:23:55 - INFO - SMOKE: Opening contact page
+20:23:59 - INFO - SMOKE: Contact page opened
+20:24:00 - INFO - SMOKE: Opening cart page
+20:24:05 - INFO - SMOKE: Cart page opened
